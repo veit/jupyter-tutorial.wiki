@@ -1,0 +1,44 @@
+Die Dokumentation sollte dem typischen Arbeitsablauf eines Projekts folgen.
+
+#. Arbeitsbereich vorbereiten
+
+   Installieren und Konfigurieren von iPython, Jupyter mit nbextensions etc., Git und DVC
+
+#. Daten sammeln
+
+   #. von einer Rest API
+   #. von einer Website (→ Beautiful Soup)
+
+#. Daten bereinigen
+
+#. Untersuchen von Datensets/Visualisierung
+
+#. Trainieren des ML-Modell
+
+#. Verbessern des Code:
+
+   #. Parametrisieren
+   #. Validieren
+   #. Performance optimieren:
+
+      #. Spezialisierte Datenstrukturen und Algorithmen
+      #. Dask, Dask-ML
+      #. Numba
+      #. Parallelisierung
+
+#. Bereitstellen des Produkts
+
+   #. Testen
+
+      Automatisieren (→ Gitlab CI)
+
+   #. Logging
+   #. Datenpipelines (→Luigi)
+   #. Erstellen eines Python-Moduls (→ cookiecutter)
+   #. Packen
+
+#. Erstellen einer Website
+
+   #. Erstellen eines Dashboard
+   #. Erstellen einer Rest API
+   #. Performance-Test (→ Locust)
